@@ -1,14 +1,51 @@
 [
+  "lastVer",
+  "iap1-sk2",
+  "iap1-tid",
+  "string",
+  "260003223718582",
+  "trial-end",
+  "int64",
+  "<binary value, not decoded>",
+  "first-run",
   "agree",
   "trial",
   "int64",
   "<binary value, not decoded>",
-  "trial-end",
-  "int64",
-  "<binary value, not decoded>",
+  "iap1-time",
+  "string",
+  "2026-09-13T22:18:48-05:00",
+  "game-con-list",
+  "[]uint8",
+  [
+    {
+      "a": "057e_2006_6d75c0c4",
+      "b": 281474976710656,
+      "c": 179955455,
+      "f": "50:23:6D:75:C0:C4",
+      "g": 0.15,
+      "o": "50:23:6D:75:C0:C4",
+      "q": 12100
+    },
+    {
+      "a": "057e_2007_643105fa",
+      "b": 562949953421312,
+      "c": 179955455,
+      "f": "AC:FA:E4:31:05:FA",
+      "o": "AC:FA:E4:31:05:FA",
+      "q": 12100
+    }
+  ],
+  "settingsFormat",
+  "target-app-list",
+  "[]uint8",
+  [
+    {
+      "i": "Default"
+    }
+  ],
   "mapping",
   "[]uint8",
-  "k",
   [
     {
       "e": "057e_2006_6d75c0c4",
@@ -55,7 +92,11 @@
         },
         "2048": {
           "o": 14,
-          "q": "enter",
+          "p": [
+            "command",
+            "shift"
+          ],
+          "q": "4",
           "r": 1,
           "u": "com.apple.keylayout.US"
         },
@@ -180,7 +221,10 @@
           "u": "com.apple.keylayout.US"
         },
         "128": {
-          "o": 11,
+          "o": 14,
+          "p": [
+            "right shift"
+          ],
           "r": 1,
           "u": "com.apple.keylayout.US"
         },
@@ -249,7 +293,7 @@
         },
         "4294968320": {
           "o": 6,
-          "r": 1,
+          "r": 0.7118644,
           "t": 2,
           "u": "com.apple.keylayout.US"
         },
@@ -303,45 +347,6 @@
           "u": "com.apple.keylayout.US"
         }
       }
-    }
-  ],
-  "first-run",
-  "lastVer",
-  "settingsFormat",
-  "target-app-list",
-  "[]uint8",
-  [
-    {
-      "i": "Default"
-    }
-  ],
-  "iap1-sk2",
-  "iap1-time",
-  "string",
-  "2026-09-13T22:18:48-05:00",
-  "iap1-tid",
-  "string",
-  "260003223718582",
-  "game-con-list",
-  "[]uint8",
-  [
-    {
-      "a": "057e_2006_6d75c0c4",
-      "b": 281474976710656,
-      "c": 179955455,
-      "f": "50:23:6D:75:C0:C4",
-      "g": 0.15,
-      "o": "50:23:6D:75:C0:C4",
-      "q": 12100
-    },
-    {
-      "a": "057e_2007_643105fa",
-      "b": 562949953421312,
-      "c": 179955455,
-      "f": "AC:FA:E4:31:05:FA",
-      "h": 0.15,
-      "o": "AC:FA:E4:31:05:FA",
-      "q": 12100
     }
   ]
 ]
