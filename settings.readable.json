@@ -1,20 +1,9 @@
 [
+  "settingsFormat",
   "lastVer",
-  "iap1-sk2",
-  "iap1-tid",
-  "string",
-  "260003223718582",
-  "trial-end",
-  "int64",
-  "<binary value, not decoded>",
-  "first-run",
-  "agree",
   "trial",
   "int64",
   "<binary value, not decoded>",
-  "iap1-time",
-  "string",
-  "2026-09-13T22:18:48-05:00",
   "game-con-list",
   "[]uint8",
   [
@@ -32,11 +21,11 @@
       "b": 562949953421312,
       "c": 179955455,
       "f": "AC:FA:E4:31:05:FA",
+      "h": 0.25,
       "o": "AC:FA:E4:31:05:FA",
       "q": 12100
     }
   ],
-  "settingsFormat",
   "target-app-list",
   "[]uint8",
   [
@@ -44,8 +33,17 @@
       "i": "Default"
     }
   ],
+  "trial-end",
+  "int64",
+  "<binary value, not decoded>",
+  "iap1-sk2",
+  "first-run",
+  "iap1-tid",
+  "string",
+  "260003223718582",
   "mapping",
   "[]uint8",
+  "p",
   [
     {
       "e": "057e_2006_6d75c0c4",
@@ -81,8 +79,7 @@
           "u": "com.apple.keylayout.US"
         },
         "16777216": {
-          "o": 1,
-          "r": 1
+          "o": 1
         },
         "2": {
           "o": 14,
@@ -92,11 +89,7 @@
         },
         "2048": {
           "o": 14,
-          "p": [
-            "command",
-            "shift"
-          ],
-          "q": "4",
+          "q": "enter",
           "r": 1,
           "u": "com.apple.keylayout.US"
         },
@@ -221,10 +214,7 @@
           "u": "com.apple.keylayout.US"
         },
         "128": {
-          "o": 14,
-          "p": [
-            "right shift"
-          ],
+          "o": 11,
           "r": 1,
           "u": "com.apple.keylayout.US"
         },
@@ -241,8 +231,7 @@
           "u": "com.apple.keylayout.US"
         },
         "16777216": {
-          "o": 1,
-          "r": 1
+          "o": 1
         },
         "2": {
           "o": 14,
@@ -293,7 +282,7 @@
         },
         "4294968320": {
           "o": 6,
-          "r": 0.7118644,
+          "r": 0.70852757,
           "t": 2,
           "u": "com.apple.keylayout.US"
         },
@@ -304,7 +293,9 @@
         },
         "512": {
           "o": 14,
-          "q": "tab",
+          "p": [
+            "right shift"
+          ],
           "r": 1,
           "u": "com.apple.keylayout.US"
         },
@@ -315,7 +306,7 @@
         },
         "64": {
           "o": 14,
-          "q": "f13",
+          "q": "a",
           "r": 1,
           "u": "com.apple.keylayout.US"
         },
@@ -348,5 +339,9 @@
         }
       }
     }
-  ]
+  ],
+  "agree",
+  "iap1-time",
+  "string",
+  "2026-09-13T22:18:48-05:00"
 ]
