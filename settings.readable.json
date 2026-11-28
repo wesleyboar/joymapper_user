@@ -1,49 +1,10 @@
 [
-  "settingsFormat",
-  "lastVer",
-  "trial",
-  "int64",
-  "<binary value, not decoded>",
-  "game-con-list",
-  "[]uint8",
-  [
-    {
-      "a": "057e_2006_6d75c0c4",
-      "b": 281474976710656,
-      "c": 179955455,
-      "f": "50:23:6D:75:C0:C4",
-      "g": 0.15,
-      "o": "50:23:6D:75:C0:C4",
-      "q": 12100
-    },
-    {
-      "a": "057e_2007_643105fa",
-      "b": 562949953421312,
-      "c": 179955455,
-      "f": "AC:FA:E4:31:05:FA",
-      "h": 0.25,
-      "o": "AC:FA:E4:31:05:FA",
-      "q": 12100
-    }
-  ],
-  "target-app-list",
-  "[]uint8",
-  [
-    {
-      "i": "Default"
-    }
-  ],
-  "trial-end",
-  "int64",
-  "<binary value, not decoded>",
-  "iap1-sk2",
-  "first-run",
   "iap1-tid",
   "string",
   "260003223718582",
   "mapping",
   "[]uint8",
-  "p",
+  "v",
   [
     {
       "e": "057e_2006_6d75c0c4",
@@ -79,7 +40,8 @@
           "u": "com.apple.keylayout.US"
         },
         "16777216": {
-          "o": 1
+          "o": 1,
+          "r": 1
         },
         "2": {
           "o": 14,
@@ -181,7 +143,7 @@
             "command",
             "shift"
           ],
-          "q": "5",
+          "q": "4",
           "r": 1,
           "u": "com.apple.keylayout.US"
         },
@@ -343,5 +305,44 @@
   "agree",
   "iap1-time",
   "string",
-  "2026-09-13T22:18:48-05:00"
+  "2026-09-13T22:18:48-05:00",
+  "trial-end",
+  "int64",
+  "<binary value, not decoded>",
+  "iap1-sk2",
+  "first-run",
+  "trial",
+  "int64",
+  "<binary value, not decoded>",
+  "game-con-list",
+  "[]uint8",
+  [
+    {
+      "a": "057e_2006_6d75c0c4",
+      "b": 281474976710656,
+      "c": 179955455,
+      "f": "50:23:6D:75:C0:C4",
+      "g": 0.15,
+      "o": "50:23:6D:75:C0:C4",
+      "q": 12100
+    },
+    {
+      "a": "057e_2007_643105fa",
+      "b": 562949953421312,
+      "c": 179955455,
+      "f": "AC:FA:E4:31:05:FA",
+      "h": 0.25,
+      "o": "AC:FA:E4:31:05:FA",
+      "q": 12100
+    }
+  ],
+  "target-app-list",
+  "[]uint8",
+  [
+    {
+      "i": "Default"
+    }
+  ],
+  "settingsFormat",
+  "lastVer"
 ]
